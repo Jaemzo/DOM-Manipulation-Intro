@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        img{
+            width: 500px;
+        }
+    </style>
+</head>
+<body>
+    <div id="title" class="hero">Hola</div>
+    <div id="stash">
+    <img src="https://i.ytimg.com/vi/zAnkXo_n0dA/maxresdefault.jpg" alt="DK">
+
+    </div>
+    <ul>
+        <li class="item">6</li>
+        <li class="item">7</li>
+    </ul>
+    <script>
+        //words used to declare variables:
+        //const - creates a constant
+        //let - creates a variable that can be change - proper scoping
+
+
+        console.log("Hello World");
+        //Line comment for Javascript
+        //Get an element by it's ID
+        const header = document.getElementById("title");
+        console.log(header);
+        header.innerText = "Thomas is gay";
+
+        /* This is a block comment
+        Basic ways to select elements
+        getElementById
+        querySelector(css selector) Note: This returns just the first occurence
+        querySelectorAll(css selector) Note: This returns an HTML Collection (AKA list)
+        */
+       //querySelector demo
+       const firstLI = document.querySelector("li");
+       firstLI.style.color = "red";
+       firstLI.style.fontSize = "3em";
+       //querySelectorAll demo
+       const allLIs = document.querySelectorAll('.item');
+       allLIs[1].style.color = "green";
+       allLIs[1].innerHTML = `
+       <span class='six'>6</span>
+       <span id='seven'>7</span>`
+        const span6 = document.querySelector(".six");
+        span6.style.fontSize = "2em";
+        const span7 = document.getElementById("seven");
+        seven.style.display = "inline-block";
+        seven.style.transform = "rotate(179deg)";
+
+        //Changes the source of the image by taking the line that prompts an image to appear
+        document.querySelector("img").src = "https://yt3.googleusercontent.com/gkq2TEEO911EzCGOoGp2NPY7h06XBjb05OF1avumZZMawfUCb-JMeYaPWmPbnJTJkDkOuFE1Ig=s900-c-k-c0x00ffffff-no-rj"
+        document.querySelector("img").style.display = "block";
+        const stash = document.getElementById("stash");
+        //create an element
+        const myH2 = document.createElement("h2");
+        myH2.innerHTML = "Thomas, please be straight";
+        stash.prepend(myH2); //sets to front of the list
+        stash.append("thomas thinks his boyfriend is a girl"); //adds to the back of the list
+        myH2.after("its def a guy"); //Inserts an element right after the first element
+        myH2.before("thomas isnt straight"); //Inserts text to be infront of first element
+
+        /*methods to use most:
+        querySelector / querySelectorAll
+        append/prepend
+        innerHTML
+        */
+
+    </script>
+</body>
+</html>
